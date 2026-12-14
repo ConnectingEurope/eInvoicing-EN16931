@@ -711,9 +711,9 @@
 	<param name="CII-DT-008" value="not(@name)"/>
 	<param name="CII-DT-009" value="not(@listURI)"/>
 	<!-- Type Code without attributes-->
-	<param name="CII-DT-010" value="not(@listID)"/>
-	<param name="CII-DT-011" value="not(@listAgencyID)"/>
-	<param name="CII-DT-012" value="not(@listVersionID)"/>
+	<param name="CII-DT-010" value="not(parent::rsm:ExchangedDocument/parent::rsm:CrossIndustryInvoice) or not(@listID)"/>
+	<param name="CII-DT-011" value="not(parent::rsm:ExchangedDocument/parent::rsm:CrossIndustryInvoice) or not(@listAgencyID)"/>
+	<param name="CII-DT-012" value="not(parent::rsm:ExchangedDocument/parent::rsm:CrossIndustryInvoice) or not(@listVersionID)"/>
 	<param name="CII-DT-013" value="not(@languageID)"/>
 	<param name="CII-DT-014" value="not(@languageLocaleID)"/>
 	<!-- ReferencedDocumentType -->
@@ -816,7 +816,7 @@
 
 	<!-- Sections -->
 
-	<param name="AttachmentBinaryObject" value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:ApplicableHeaderTradeAgreement/ram:AdditionalReferencedDocument/ram:AttachmentBinaryObject"/><param name="AdditionalReferencedDocument" value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:ApplicableHeaderTradeAgreement/ram:AdditionalReferencedDocument"/>	<param name="Invoice_line" value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:IncludedSupplyChainTradeLineItem/ram:AssociatedDocumentLineDocument"/>
+	<param name="AttachmentBinaryObject" value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:ApplicableHeaderTradeAgreement/ram:AdditionalReferencedDocument/ram:AttachmentBinaryObject"/><param name="AdditionalReferencedDocument" value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:ApplicableHeaderTradeAgreement/ram:AdditionalReferencedDocument"/>	<param name="Invoice_line" value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:IncludedSupplyChainTradeLineItem"/>
 	<param name="AssociatedDocumentLineDocument" value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:IncludedSupplyChainTradeLineItem/ram:AssociatedDocumentLineDocument"/>
 	<param name="Invoice" value="/rsm:CrossIndustryInvoice"/>
 	<param name="Document_Context" value="/rsm:CrossIndustryInvoice/rsm:ExchangedDocumentContext"/>
@@ -830,8 +830,6 @@
            /rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:IncludedSupplyChainTradeLineItem/ram:SpecifiedTradeProduct/ram:SellerAssignedID"/>
 	<param name="IDType" value="//ram:*[ends-with(name(), 'ID')]"/>
 	<param name="TypeCodeType" value="//ram:TypeCode"/>
-	<param name="NoAttributesTypeCodeType"
-		value="/rsm:CrossIndustryInvoice/rsm:ExchangedDocument/ram:TypeCode"/>
 	<param name="CategoryCodeNoAttributes"
 		value="/rsm:CrossIndustryInvoice/rsm:SupplyChainTradeTransaction/ram:IncludedSupplyChainTradeLineItem/ram:SpecifiedLineTradeSettlement/ram:ApplicableTradeTax/ram:CategoryCode"/>
 	<param name="SpecifiedTradeProduct"
