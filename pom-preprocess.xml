@@ -12,7 +12,7 @@
     <version>3.1.0</version>
   </parent>
   <artifactId>centc434-validation-rules</artifactId>
-  <version>1.3.17</version>
+  <version>1.3.17.1</version>
   <name>centc434-validation-rules</name>
   <description>EN16931 - CEN/TC 434 validation rules</description>
   <url>https://github.com/CenPC434/validation</url>
@@ -72,7 +72,7 @@
           <keepReports>false</keepReports>
           <keepEmptyPatterns>false</keepEmptyPatterns>
           <!-- keep the leading and trailing spaces! -->
-          <schHeader> Schematron version 1.3.17 - Last update: 2026-10-09 </schHeader>
+          <schHeader> Schematron version 1.3.17.1 - Last update: 2026-12-21 </schHeader>
         </configuration>
       </plugin>
     </plugins>
