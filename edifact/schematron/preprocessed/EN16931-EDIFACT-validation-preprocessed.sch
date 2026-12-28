@@ -6,6 +6,7 @@
 -->
 <!--Schematron version 1.3.17 - Last update: 2026-10-09-->
 <schema xmlns="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt2">
+  <title>EN16931 model bound to EDIFACT</title>
   <phase id="EN16931-model-phase">
     <active pattern="EN16931-EDIFACT-Model" />
   </phase>
