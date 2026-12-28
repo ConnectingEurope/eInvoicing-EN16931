@@ -2,7 +2,7 @@
 if [ -n "${JAVA_HOME+1}" ]; then
   echo "JAVA_HOME is set to $JAVA_HOME"
 else
-  export JAVA_HOME=/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home
+  export JAVA_HOME=/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home
   export PATH=/opt/apache-maven-3.9.9/bin:"$PATH"
 fi
 
@@ -36,7 +36,7 @@ mv edifact/xslt/EN16931-EDIFACT-validation-preprocessed.xslt edifact/xslt/EN1693
 rm ubl/xslt/EN16931-UBL-validation.xslt
 mv ubl/xslt/EN16931-UBL-validation-preprocessed.xslt ubl/xslt/EN16931-UBL-validation.xslt 
 
-# Add license headers to all relevant files (requires Java 21+)
+# Add license headers to all relevant files
 mvn -f pom-license.xml license:format || exit 1
 
 # validate afterwards
