@@ -8,7 +8,7 @@ fi
 
 # The ph-schematron command line client as Docker image
 SCH_IMAGE=phelger/schematron:latest
-SCH_HEADER="Schematron version 1.3.17 - Last update: 2026-10-09"
+SCH_HEADER="Schematron version 1.3.17.1 - Last update: 2026-12-21"
 
 # Run the ph-schematron command line client on the current directory
 sch() {

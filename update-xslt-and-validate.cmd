@@ -2,7 +2,7 @@
 
 rem The ph-schematron command line client as Docker image
 set SCH_IMAGE=phelger/schematron:latest
-set SCH_HEADER="Schematron version 1.3.17 - Last update: 2026-10-09"
+set SCH_HEADER="Schematron version 1.3.17.1 - Last update: 2026-12-21"
 set SCH=docker run --rm -v "%CD%:/data" %SCH_IMAGE%
 
 rem get the latest version of the image
